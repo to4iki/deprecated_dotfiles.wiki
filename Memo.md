@@ -9,7 +9,10 @@
     - [zsh-bdで親ディレクトリへの移動を便利にする - Glide Note - グライドノート](http://blog.glidenote.com/blog/2014/05/15/zsh-bd/)
 
 ## tmux
-- [近頃の開発環境 : Mosh、z、tmux、Emacs、Perl について - naoyaのはてなダイアリー](http://d.hatena.ne.jp/naoya/20130108/1357630895)
+- メモ
+    - [近頃の開発環境 : Mosh、z、tmux、Emacs、Perl について - naoyaのはてなダイアリー](http://d.hatena.ne.jp/naoya/20130108/1357630895)
+- 解説、説明
+   [dotfiles/tmux.conf](https://github.com/to4iki/dotfiles/blob/e01f110b8318860467cc2e8b4e3636f0e9630998/tmux/tmux.conf)
 
 ## utils
 - Notification

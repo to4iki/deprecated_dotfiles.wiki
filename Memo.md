@@ -8,6 +8,9 @@
 - bd()
     - [zsh-bdで親ディレクトリへの移動を便利にする - Glide Note - グライドノート](http://blog.glidenote.com/blog/2014/05/15/zsh-bd/)
 
+## tmux
+- [近頃の開発環境 : Mosh、z、tmux、Emacs、Perl について - naoyaのはてなダイアリー](http://d.hatena.ne.jp/naoya/20130108/1357630895)
+
 ## utils
 - Notification
     - [Macで時間のかかるコマンドが終わったら、自動で通知するzsh設定 - Qiita](http://qiita.com/kei_s/items/96ee6929013f587b5878)

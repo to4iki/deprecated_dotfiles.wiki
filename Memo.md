@@ -1,3 +1,7 @@
+## see also
+- [tcnksm/dotfiles](https://github.com/tcnksm/dotfiles)
+- [fujimura/dotfiles](https://github.com/fujimura/dotfiles)
+
 ## function
 - git_status()
     - [Zsh - よく実行するコマンドにキーバインドを割り当てると捗る話 - Qiita](http://qiita.com/yuku_t/items/e58cbecf13407446bd50)

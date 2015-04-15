@@ -1,6 +1,7 @@
 ## see also
 - [tcnksm/dotfiles](https://github.com/tcnksm/dotfiles)
 - [fujimura/dotfiles](https://github.com/fujimura/dotfiles)
+- [ToQoz/dotfiles](https://github.com/ToQoz/dotfiles)
 
 ## Bundle
 - [さようならbrew-bundle, こんにちはBrewdler - 株式会社BEFOOL](http://befool.co.jp/blog/jiska/farewell-brew-bundle-hello-brew-brewdler/)
